@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Stream Notify",
+  "version": "1.2.0",
+  "description": "Animated favicon when Claude is generating a response",
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "host_permissions": ["https://claude.ai/*"],
+  "permissions": [],
+  "icons": {
+    "128": "icons/icon-128.png"
+  }
+}
